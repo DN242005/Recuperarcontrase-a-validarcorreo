@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RF12 Recuperacion</string>
+    <string name="title_activity_main">RF12 Recuperacion</string>
+    <string name="package_name">com.rf12.recuperacion</string>
+    <string name="custom_url_scheme">com.rf12.recuperacion</string>
+</resources>

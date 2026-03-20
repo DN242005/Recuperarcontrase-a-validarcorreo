@@ -1,0 +1,12 @@
+{
+  "appId": "com.rf12.recuperacion",
+  "appName": "RF12 Recuperacion",
+  "webDir": "dist",
+  "server": {
+    "url": "http://100.70.206.38:5173",
+    "cleartext": true,
+    "allowNavigation": [
+      "100.70.206.38"
+    ]
+  }
+}
